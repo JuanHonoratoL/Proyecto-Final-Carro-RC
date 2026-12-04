@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base translúcida escarchada -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:centerColor="#4022334D"
+                android:endColor="#33111B2B"
+                android:startColor="#593B5278"
+                android:type="linear" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <!-- Brillo especular superior tipo cristal líquido -->
+    <item
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#08FFFFFF"
+                android:endColor="#18FFFFFF"
+                android:startColor="#35FFFFFF"
+                android:type="linear" />
+            <corners android:radius="19dp" />
+            <stroke
+                android:width="1.2dp"
+                android:color="#75FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

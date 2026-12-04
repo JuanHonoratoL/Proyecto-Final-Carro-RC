@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado presionado: Cristal líquido iluminado translúcido -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="270"
+                        android:centerColor="#66284870"
+                        android:endColor="#591C3252"
+                        android:startColor="#803B699E"
+                        android:type="linear" />
+                    <corners android:radius="18dp" />
+                </shape>
+            </item>
+            <item
+                android:bottom="1dp"
+                android:left="1dp"
+                android:right="1dp"
+                android:top="1dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="270"
+                        android:centerColor="#1AFFFFFF"
+                        android:endColor="#2EFFFFFF"
+                        android:startColor="#66FFFFFF"
+                        android:type="linear" />
+                    <corners android:radius="17dp" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="#FF38BDF8" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Estado normal: Cristal líquido oscuro translúcido (no azul sólido) -->
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="315"
+                        android:centerColor="#45152033"
+                        android:endColor="#380E1624"
+                        android:startColor="#5922324D"
+                        android:type="linear" />
+                    <corners android:radius="18dp" />
+                </shape>
+            </item>
+            <item
+                android:bottom="1dp"
+                android:left="1dp"
+                android:right="1dp"
+                android:top="1dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="270"
+                        android:centerColor="#08FFFFFF"
+                        android:endColor="#18FFFFFF"
+                        android:startColor="#3BFFFFFF"
+                        android:type="linear" />
+                    <corners android:radius="17dp" />
+                    <stroke
+                        android:width="1.4dp"
+                        android:color="#9938BDF8" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
